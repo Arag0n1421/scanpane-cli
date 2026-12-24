@@ -1,11 +1,12 @@
 {
   "name": "scanpane",
-  "version": "0.1.0",
-  "description": "Zero-dependency CLI, Claude/Cursor Skill, and MCP client for 25-second passive pre-launch trust, privacy, security & buyer-readiness audits via scanpane.com.",
+  "version": "0.1.1",
+  "description": "Zero-dependency CLI, Claude/Cursor Skill, and stdio/remote MCP server for 25-second passive pre-launch trust, privacy, security & buyer-readiness audits via scanpane.com.",
   "license": "MIT",
   "type": "module",
   "bin": {
-    "scanpane": "./bin/scanpane.mjs"
+    "scanpane": "./bin/scanpane.mjs",
+    "scanpane-mcp": "./bin/scanpane-mcp.mjs"
   },
   "files": [
     "bin/",
@@ -13,6 +14,8 @@
     "SKILL.md",
     ".mcp.json",
     ".cursor/",
+    "Dockerfile",
+    "glama.json",
     "README.md",
     "LICENSE"
   ],

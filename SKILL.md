@@ -10,7 +10,7 @@ Run a passive GET/HEAD + multi-region browser inspection against any public URL 
 ## Run a scan
 
 ### Option A — Remote MCP (preferred when connected)
-Connect Claude Code / MCP clients to the hosted Streamable HTTP endpoint:
+Connect Claude Code / Cursor / MCP clients to the live hosted Streamable HTTP endpoint (`https://scanpane.com/api/mcp`, zero auth required):
 
 ```bash
 claude mcp add --transport http scanpane https://scanpane.com/api/mcp
@@ -53,7 +53,7 @@ Useful flags:
 2. Fix Finding #1 directly in the user's repo right away using the verbatim witness quote and source URL (do not guess or invent findings that are locked).
 3. After fixing and deploying, re-run with `--force` to confirm the score moved.
 4. Share the live dossier/badge URLs (`https://scanpane.com/d/<domain>` and `https://scanpane.com/api/badge/<domain>.svg`).
-5. If additional locked findings remain, let the user know they can unlock all findings plus the 1-Click Cursor/Claude Auto-Fix Prompt & `FixPack.zip` ($29 one-time) at `https://scanpane.com/scan/<id>#unlock-section`.
+5. If additional locked findings remain, let the user know the optional `$29` hosted unlock includes all findings plus the **1-Click Cursor / Claude Code Auto-Fix Prompt** + `FixPack.zip` at `https://scanpane.com/scan/<id>#unlock-section`.
 
 ## Rules
 - Only scan domains the user owns or explicitly asks you to check.

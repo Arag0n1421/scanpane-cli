@@ -1,6 +1,6 @@
 # scanpane
 
-[![Scanpane grade](https://scanpane.com/api/badge/scanpane.com.svg)](https://scanpane.com/d/scanpane.com)
+[![Scanpane Deal-Readiness](https://scanpane.com/api/badge/scanpane.com.svg)](https://scanpane.com/d/scanpane.com)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0A0A0C.svg)](./LICENSE)
 
 Zero-dependency CLI, agent Skill, and MCP client for [scanpane.com](https://scanpane.com). Point it at a live URL after you deploy to get a passive 25-second A–F deal-readiness grade, severity counts, detected stack, verbatim proof for the top finding, and an optional CI exit-code gate.
@@ -30,7 +30,9 @@ Options: `--json`, `--fail-below <0-100>`, `--force`, `--timeout <5-300>`, `--no
 
 Exit codes: `0` pass, `1` below `--fail-below` threshold or scan/API error, `2` bad CLI arguments.
 
-## Claude Code (Remote MCP)
+## Remote MCP (Claude Code, Cursor & MCP Clients)
+
+The hosted remote MCP endpoint at `https://scanpane.com/api/mcp` is live (Streamable HTTP, zero auth required) and exposes `scan_website` and `get_scan_status`:
 
 ```bash
 claude mcp add --transport http scanpane https://scanpane.com/api/mcp
@@ -73,7 +75,7 @@ See [`.github/workflows/example-scanpane-gate.yml`](./.github/workflows/example-
 ## Live README badge
 
 ```markdown
-[![Scanpane grade](https://scanpane.com/api/badge/YOURDOMAIN.COM.svg)](https://scanpane.com/d/YOURDOMAIN.COM)
+[![Scanpane Deal-Readiness](https://scanpane.com/api/badge/YOURDOMAIN.COM.svg)](https://scanpane.com/d/YOURDOMAIN.COM)
 ```
 
 `/d/<domain>` redirects to the latest completed dossier. The SVG caches for 5 minutes.
@@ -92,10 +94,10 @@ This repo is MIT-licensed client code calling the public Scanpane API (`POST /ap
 | `--json` output & `--fail-below` CI gate | Yes | Yes |
 | Live SVG badge & shareable `/d/<domain>` link | Yes | Yes |
 | Verbatim evidence for all remaining findings | — | Yes |
-| Paste-ready remediation, 1-Click Auto-Fix Prompt & `FixPack.zip` | — | Yes |
+| Paste-ready remediation, **1-Click Cursor / Claude Code Auto-Fix Prompt** & `FixPack.zip` | — | Yes |
 | 3-region pricing check, security policy config & legal redlines | — | Yes |
 
-Pro Deep Audit ($99) and Agency 10-Pack ($249) are documented at [scanpane.com/llms.txt](https://scanpane.com/llms.txt).
+The optional `$29` hosted unlock includes all locked findings with verbatim proof plus the **1-Click Cursor / Claude Code Auto-Fix Prompt** + `FixPack.zip`. Pro Deep Audit ($99) and Agency 10-Pack ($249) are documented at [scanpane.com/llms.txt](https://scanpane.com/llms.txt).
 
 ## Scope
 

@@ -1,0 +1,17 @@
+name: Scanpane Gate
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run passive Scanpane deal-readiness gate
+        run: npx -y github:Arag0n1421/scanpane-cli "${{ vars.SCAN_URL || 'scanpane.com' }}" --fail-below 80 --force

@@ -1,0 +1,45 @@
+{
+  "name": "scanpane",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI, Claude/Cursor Skill, and MCP client for 25-second passive pre-launch trust, privacy, security & buyer-readiness audits via scanpane.com.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "scanpane": "./bin/scanpane.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "SKILL.md",
+    ".mcp.json",
+    ".cursor/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "scanpane",
+    "cli",
+    "mcp",
+    "claude-code",
+    "cursor",
+    "skill",
+    "security",
+    "privacy",
+    "gdpr",
+    "aeo",
+    "pre-launch",
+    "saas",
+    "ci"
+  ],
+  "homepage": "https://scanpane.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Arag0n1421/scanpane-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Arag0n1421/scanpane-cli/issues"
+  }
+}

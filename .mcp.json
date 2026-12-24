@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "scanpane": {
+      "type": "http",
+      "url": "https://scanpane.com/api/mcp"
+    }
+  }
+}

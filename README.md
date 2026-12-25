@@ -1,5 +1,7 @@
 # scanpane
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-arag0n1421-scanpane-cli-4b8353ec/badge.svg)](https://www.tensorblock.co/mcp/servers/github-arag0n1421-scanpane-cli-4b8353ec)
+
 [![Scanpane Deal-Readiness](https://scanpane.com/api/badge/scanpane.com.svg)](https://scanpane.com/d/scanpane.com)
 [![Arag0n1421/scanpane-cli MCP server](https://glama.ai/mcp/servers/Arag0n1421/scanpane-cli/badges/score.svg)](https://glama.ai/mcp/servers/Arag0n1421/scanpane-cli)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0A0A0C.svg)](./LICENSE)

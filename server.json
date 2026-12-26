@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.Arag0n1421/scanpane",
+  "description": "25-second passive live URL audit for production security, GDPR trackers, DNS/SPF/DMARC, and broken JS.",
+  "repository": {
+    "url": "https://github.com/Arag0n1421/scanpane-cli",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://scanpane.com/api/mcp"
+    }
+  ]
+}

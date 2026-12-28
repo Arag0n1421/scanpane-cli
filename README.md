@@ -2,6 +2,7 @@
 
 [![Scanpane Deal-Readiness](https://scanpane.com/api/badge/scanpane.com.svg)](https://scanpane.com/d/scanpane.com)
 [![Arag0n1421/scanpane-cli MCP server](https://glama.ai/mcp/servers/Arag0n1421/scanpane-cli/badges/score.svg)](https://glama.ai/mcp/servers/Arag0n1421/scanpane-cli)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/arag0n1421/scanpane-cli)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0A0A0C.svg)](./LICENSE)
 
 Zero-dependency CLI, agent Skill, and MCP client for [scanpane.com](https://scanpane.com). Point it at a live URL after you deploy to get a passive 25-second A–F deal-readiness grade, severity counts, detected stack, verbatim proof for the top finding, and an optional CI exit-code gate.
@@ -74,7 +75,7 @@ docker build -t scanpane-mcp .
 docker run -i --rm scanpane-mcp
 ```
 
-Listed on [Glama MCP Servers](https://glama.ai/mcp/servers/Arag0n1421/scanpane-cli) and [Glama MCP Connectors](https://glama.ai/mcp/connectors).
+Listed on [Glama MCP Servers](https://glama.ai/mcp/servers/Arag0n1421/scanpane-cli), [Glama MCP Connectors](https://glama.ai/mcp/connectors), and [mcpservers.org](https://mcpservers.org/servers/arag0n1421/scanpane-cli).
 
 ## Agent Skill (Claude Code, Cursor, Codex, Antigravity)
 
